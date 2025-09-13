@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "textbook-1", "imageUrl": "https://picsum.photos/seed/101/400/600", "imageHint": "textbook"
+    },
+    {
+      "id": "desk-lamp-1", "imageUrl": "https://picsum.photos/seed/102/400/600", "imageHint": "desk lamp"
+    },
+    {
+      "id": "mini-fridge-1", "imageUrl": "https://picsum.photos/seed/103/400/600", "imageHint": "mini fridge"
+    },
+    {
+      "id": "backpack-1", "imageUrl": "https://picsum.photos/seed/104/400/600", "imageHint": "backpack"
+    },
+    {
+      "id": "calculator-1", "imageUrl": "https://picsum.photos/seed/105/400/600", "imageHint": "calculator"
+    },
+    {
+      "id": "headphones-1", "imageUrl": "https://picsum.photos/seed/106/400/600", "imageHint": "headphones"
+    },
+    {
+      "id": "bike-1", "imageUrl": "https://picsum.photos/seed/107/400/600", "imageHint": "bicycle"
+    },
+    {
+      "id": "chair-1", "imageUrl": "https://picsum.photos/seed/108/400/600", "imageHint": "desk chair"
+    },
+    {
+      "id": "laptop-1", "imageUrl": "https://picsum.photos/seed/109/400/600", "imageHint": "laptop"
+    },
+    {
+      "id": "monitor-1", "imageUrl": "https://picsum.photos/seed/110/400/600", "imageHint": "computer monitor"
+    }
+  ]
+}
